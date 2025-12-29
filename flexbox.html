@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Flexbox Cards</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: rgb(227, 191, 47); 
+    }
+
+    h1 {
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      height: 500px;
+      gap: 1rem;
+      
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 2px;
+      box-shadow: 0 2px 4px rgba(29, 20, 20, 0.1);
+      max-width: 300px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .card img {
+      width: 60px;
+      margin-bottom: 70px;
+    }
+
+   
+  </style>
+</head>
+<body>
+  <h1>CSS Flexbox Cards</h1>
+  <div class="container">
+    <div class="card">
+      <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="Angular Logo">
+      <h2>Angular</h2>
+      <p>Angular is a popular front-end framework developed by Google for building dynamic web applications. It uses TypeScript and follows a component-based architecture that makes code easier to manage and scale.</p>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="React Logo">
+      <h2>React</h2>
+      <p>React is a JavaScript library used to build fast and interactive user interfaces. It focuses on reusable components and efficient updates with a virtual DOM.</p>
+    </div>
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Vue.js_Logo_2.svg" alt="Vue Logo">
+      <h2>Vue</h2>
+      <p>Vue is a progressive JavaScript framework used for building user interfaces and single-page applications. It is known for its simple syntax, flexibility, and easy integration with existing projects.</p>
+    </div>
+  </div>
+</body>
+</html>
